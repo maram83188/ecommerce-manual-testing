@@ -1,0 +1,29 @@
+---
+
+## TC009 - Checkout with Empty Last Name
+
+**Test Objective:** Verify that the system validates the Last Name field.
+
+**Preconditions:**
+- User is logged in.
+- Shopping cart contains Sauce Labs Backpack.
+- User is on the Checkout Information page.
+
+**Test Data:**
+- First Name: Test
+- Last Name: Empty
+- Zip Code: 12345
+
+**Test Steps:**
+1. Enter Test in the First Name field.
+2. Leave the Last Name field empty.
+3. Enter 12345 in the Zip Code field.
+4. Click Continue.
+
+**Expected Result:**
+The system should prevent the user from proceeding and display a Last Name validation error.
+
+**Actual Result:**
+The system displayed: "Error: Last Name is required".
+
+**Status:** PASS
