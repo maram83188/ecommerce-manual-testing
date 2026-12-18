@@ -1,0 +1,29 @@
+---
+
+## TC010 - Checkout with Empty Postal Code
+
+**Test Objective:** Verify that the system validates the Postal Code field.
+
+**Preconditions:**
+- User is logged in.
+- Shopping cart contains Sauce Labs Backpack.
+- User is on the Checkout Information page.
+
+**Test Data:**
+- First Name: Test
+- Last Name: User
+- Postal Code: Empty
+
+**Test Steps:**
+1. Enter Test in First Name.
+2. Enter User in Last Name.
+3. Leave Postal Code empty.
+4. Click Continue.
+
+**Expected Result:**
+The system should prevent the user from proceeding and display a Postal Code validation error.
+
+**Actual Result:**
+The system displayed: "Error: Postal Code is required".
+
+**Status:** PASS
